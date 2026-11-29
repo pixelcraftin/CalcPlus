@@ -1,4 +1,4 @@
-<p align="center"><img src="https://github.com/pixelcraftin/CalcPlus/blob/main/public/icons/logo.png" width="120" alt="Calc+ Logo"></p>
+<p align="center"><img src="https://github.com/pixelcraftin/CalcPlus/blob/main/logo.png" width="120" alt="Calc+ Logo"></p>
 
 
 # Calc+
