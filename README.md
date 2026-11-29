@@ -1,12 +1,39 @@
-# Calc Plus
+<p align="center"><img src="https://github.com/pixelcraftin/CalcPlus/blob/main/public/icons/logo.png" width="120" alt="Calc+ Logo"></p>
 
-**Calc Plus** is a lightweight (< 5MB), responsive, open-source mobile calculator application built in Kotlin using Jetpack Compose. Its design is heavily inspired by the minimalist, industrial dot-matrix design language of **Nothing OS**.
 
-The project is fully compliant with open-source licensing guidelines, incorporating Google's open-source **Doto font** (SIL OFL) and is licensed under the **GNU General Public License v3.0 (GPL-3.0)**, making it ready for safe publication on GitHub and the Google Play Store.
+# Calc+
+
+**Calc+** is a lightweight, responsive, open-source mobile calculator application built in Kotlin using Jetpack Compose. Its design is heavily **inspired** by the minimalist, industrial dot-matrix design language of **Nothing OS**.
+
+
+[![License](https://img.shields.io/badge/license-AGPL%E2%80%943.0-brightgreen)](LICENSE)
+[![Android App](https://img.shields.io/badge/android-apk-orange?logo=android)](https://github.com/pixelcraftin/CalcPlus/releases/latest)
+[![Twitter](https://img.shields.io/badge/twitter-%40CraftinPixel-5c7cfa?logo=X
+)](https://x.com/CraftinPixel)
+
+<a href='https://play.google.com/store/apps/details?id=com.pixelcraftin.calcplus.app'><img alt='Get it on Google Play' src='https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png' height=80/>
 
 ---
 
-## Features
+## Preview
+
+<table>
+  <tr>
+    <td><img src="public/screenshots/Screenshot-1.png" width="250" alt="Android View"></td>
+    <td><img src="public/screenshots/Screenshot-2.png" width="250" alt="Android View"></td>
+    <td><img src="public/screenshots/Screenshot-3.png" width="250" alt="Android View"></td>
+  </tr>
+  <tr>
+    <td><img src="public/screenshots/Screenshot-4.png" width="250" alt="Android View"></td>
+    <td><img src="public/screenshots/Screenshot-5.png" width="250" alt="Android View"></td>
+    <td><img src="public/screenshots/Screenshot-6.jpeg" width="250" alt="Android View"></td>
+  </tr>
+</table>
+
+
+---
+
+### Features
 
 1. **Simple Mode:**
    - Standard math operators: `+`, `-`, `×`, `÷`, `%`.
@@ -39,86 +66,19 @@ The project is fully compliant with open-source licensing guidelines, incorporat
    - In-app credits acknowledging design influences and open-source typography creators.
    - Complete legal licensing screens displaying full GPL v3.0 guidelines and third-party licenses.
 
----
 
-## Project Structure
-
-The project follows a clean, modular layer organization:
-
-```text
-/app/src/main/java/com/pixelcraftin.calcplus/app/
-├── data/
-│   ├── Converters.kt          # Unit conversion math formulas
-│   ├── MathEngine.kt          # EMI, BMI, Split-bill helpers
-│   └── UnitData.kt            # Unit definitions for 13 categories
-├── ui/
-│   ├── components/
-│   │   ├── DisplayPanel.kt    # Scale-adaptive calculation view
-│   │   ├── HeaderBar.kt       # Sub-screen header toolbars
-│   │   ├── KeypadButton.kt    # spring anim + haptic keypad keys
-│   │   └── SettingTile.kt     # Reusable settings list row items
-│   ├── screens/
-│   │   ├── CalculatorViewModel.kt # Shared math logic and states
-│   │   ├── ConverterScreen.kt # Unit conversion UI panel
-│   │   ├── CreditsScreen.kt   # Acknowledgments
-│   │   ├── LicenseScreen.kt   # GPL v3.0 license terms display
-│   │   ├── MainScreen.kt      # Scaffold, topbar, history logs
-│   │   ├── OpenSourceLibrariesScreen.kt # Dependency disclosures
-│   │   ├── ScientificScreen.kt # Advanced math operators keypad
-│   │   ├── SimpleScreen.kt    # Standard calculator keypad
-│   │   ├── SettingsScreen.kt  # Customization dialog controllers
-│   │   └── UtilitiesScreen.kt # EMI, BMI, Split-bill panel
-│   ├── theme/
-│   │   ├── Color.kt           # Nothing OS hex color codes
-│   │   ├── Theme.kt           # Dark/Light Material schemes
-│   │   ├── Type.kt            # Font family configurations
-│   │   └── Shapes.kt          # Rect / Circle toggle calculations
-│   └── navigation/
-│       ├── NavGraph.kt        # Jetpack Navigation controller
-│       └── ScreenRoutes.kt    # Declared route paths
-├── utils/
-│   ├── ExpressionEvaluator.kt # Recursive descent parse solver
-│   └── PreferencesManager.kt  # SharedPreferences persistence
-└── MainActivity.kt            # App edge-to-edge entry point
-```
 
 ---
 
-## Build & Run Instructions
-
-### Prerequisites
-- **JDK 21** installed.
-- **Android SDK** installed (SDK level 34 is targeted).
-- Windows, macOS, or Linux command-line.
-
-### Building via Android Studio
-1. Open Android Studio.
-2. Select **File > Open** and select the `calculator` folder.
-3. Android Studio will automatically resolve Gradle dependencies.
-4. Connect an Android device or emulator (API 24+) and click **Run**.
-
-### Building via Command Line (Gradle Wrapper)
-To generate the Gradle Wrapper locally on your system, you can invoke:
-```bash
-gradle wrapper
-```
-Once the wrapper files are generated, compile and verify the project using:
-```bash
-# Clean project
-./gradlew clean
-
-# Build Debug APK (outputs to app/build/outputs/apk/debug/app-debug.apk)
-./gradlew assembleDebug
-
-# Run unit tests
-./gradlew test
-```
-
----
-
-## Open-Source Contributions & Guidelines
+### Open-Source Contributions & Guidelines
 
 We welcome open-source contributions to **Calc Plus**!
 - If you find a bug or have a suggestion, please open a GitHub Issue.
 - To submit code changes, fork the repository, make your changes on a feature branch, and submit a Pull Request.
 - **Licensing Constraint:** All additions or changes must adhere to the GNU GPL v3.0 guidelines. No proprietary or closed-source code is permitted.
+
+
+---
+*Created by [pixelcraftin](https://github.com/pixelcraftin)*
+
+* Privacy Policy : https://pixelcraftin.co.in/App%20Policy/calc-policy
